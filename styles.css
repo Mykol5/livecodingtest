@@ -1,0 +1,190 @@
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            background: #f5f7fa;
+            padding: 24px;
+            color: #2d3e50;
+        }
+
+        .dashboard {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            font-weight: 400;
+            font-size: 24px;
+            color: #4a5b6e;
+            margin-bottom: 24px;
+            letter-spacing: 0.3px;
+        }
+
+        h2 {
+            font-weight: 400;
+            font-size: 18px;
+            color: #5f6c80;
+            margin: 32px 0 16px 0;
+            padding-bottom: 8px;
+            border-bottom: 1px solid #e1e8ed;
+        }
+
+        .doctors-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 20px;
+            margin-bottom: 20px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 16px;
+            padding: 20px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.02);
+            border: 1px solid #eef2f6;
+            transition: all 0.2s ease;
+        }
+
+        .card:hover {
+            border-color: #d0dae8;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.02);
+        }
+
+        .card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 12px;
+        }
+
+        .doctor-name {
+            font-size: 18px;
+            font-weight: 500;
+            color: #1e2b3a;
+        }
+
+        .department {
+            font-size: 13px;
+            color: #7c8b9c;
+            margin-top: 4px;
+        }
+
+        .stress-container {
+            margin: 16px 0;
+        }
+
+        .stress-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 6px;
+            font-size: 13px;
+        }
+
+        .stress-label {
+            color: #6b7a8d;
+        }
+
+        .stress-value {
+            font-weight: 500;
+            color: #2d3e50;
+            transition: color 0.3s ease;
+        }
+
+        .stress-value.high {
+            color: #c44536;
+        }
+
+        .stress-bar {
+            height: 6px;
+            background: #edf2f7;
+            border-radius: 12px;
+            overflow: hidden;
+        }
+
+        .stress-fill {
+            height: 100%;
+            width: 0%;
+            background: #7c9eb2;
+            border-radius: 12px;
+            transition: width 0.5s ease-out;
+        }
+
+        .stress-fill.high {
+            background: #c44536;
+        }
+
+        .break-btn {
+            background: none;
+            border: 1px solid #dce5ec;
+            color: #5a6b7c;
+            padding: 10px 16px;
+            border-radius: 24px;
+            font-size: 14px;
+            cursor: pointer;
+            width: 100%;
+            transition: all 0.2s ease;
+            margin-top: 12px;
+        }
+
+        .break-btn:hover:not(:disabled) {
+            background: #f8faff;
+            border-color: #b0c0d4;
+            color: #2d3e50;
+        }
+
+        .break-btn:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+
+        .break-btn.confirming {
+            background: #e8f0fe;
+            border-color: #7c9eb2;
+            color: #2d3e50;
+        }
+
+        .resting-section {
+            background: #fafbfc;
+            border-radius: 16px;
+            padding: 20px;
+            border: 1px solid #eef2f6;
+        }
+
+        .resting-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .resting-item {
+            background: white;
+            padding: 8px 16px;
+            border-radius: 32px;
+            border: 1px solid #e1e8ed;
+            color: #6b7a8d;
+            font-size: 14px;
+        }
+
+        .resting-item span {
+            color: #2d3e50;
+            font-weight: 500;
+            margin-right: 4px;
+        }
+
+        .empty-state {
+            color: #8f9eb0;
+            font-size: 14px;
+            padding: 8px 0;
+        }
+
+        .last-updated {
+            text-align: right;
+            font-size: 12px;
+            color: #9aabbe;
+            margin-top: 24px;
+        }
